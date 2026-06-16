@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Web to PDF Pro",
+  "version": "1.0.0",
+  "description": "Generate pixel-perfect, vector-based PDFs of any webpage using Chrome's native DevTools engine.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "debugger",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Web to PDF Pro"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
